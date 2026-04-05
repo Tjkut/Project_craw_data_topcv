@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Airflow logs
+airflow/logs/
+logs/
+
+# Data files (thường lớn, không cần thiết commit)
+data-files/
+
+# Docker volumes & override files
+docker-compose.override.yml
+
+# Environment variables (bảo mật)
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
